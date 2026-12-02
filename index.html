@@ -100,6 +100,10 @@
 .footer-social-brand h3{margin:0 0 6px;color:var(--white);font-size:20px;line-height:1.05}
 @media(max-width:900px){.nav{gap:16px}}
 @media(max-width:650px){.nav{gap:8px}.footer-social-grid{grid-template-columns:1fr}}
+.contact-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.contact-actions a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:3px;color:var(--white)}
+.contact-actions a:hover{border-color:var(--red)}
+.contact-actions a:focus-visible{outline:2px solid #ff6567;outline-offset:3px}
 
 </style></head>
 <body>
@@ -294,7 +298,27 @@
 <div class="wrap aboutgrid"><div><div class="eyebrow">Nuestra esencia</div><h2 id="titulo-nosotros">DONDE LAS IDEAS SE CONVIERTEN EN ACERO</h2><p>En Industrias Olivas desarrollamos trabajos metalmecánicos para clientes particulares, comercios y proyectos industriales. Combinamos experiencia en fabricación con maquinaria especializada para dar forma a cada proyecto.</p><a class="btn outline" href="#contacto">Cuéntanos tu proyecto →</a></div><div class="aboutbox"><h3>FABRICAMOS A TU MEDIDA.</h3><p>Desde una puerta personalizada hasta accesorios para UTV o un asador para grandes reuniones. Cada proyecto comienza con una idea y termina con trabajo bien hecho.</p></div></div></section>
 
 <section id="contacto" aria-labelledby="titulo-contacto">
-<div class="wrap contact"><div><div class="eyebrow">Hablemos de tu proyecto</div><h2 id="titulo-contacto">SOLICITA TU COTIZACIÓN</h2><p>Cuéntanos qué necesitas. Al enviar el formulario se abrirá WhatsApp con tu solicitud preparada para enviarla.</p><p><b>WhatsApp:</b> +52 659 393 1946<br><b>Ubicación:</b> Namiquipa, Chihuahua, México</p></div><form id="quote"><div><label for="name">Tu nombre</label><input id="name" required placeholder="Nombre completo"></div><div><label for="phone">Tu teléfono (opcional)</label><input id="phone" inputmode="tel" placeholder="Número de contacto"></div><div><label for="brand">Marca o área</label><select id="brand"><option>Industrias Olivas</option><option>Asadores Pabol</option><option>PX Customs</option></select></div><div><label for="item">Producto o proyecto</label><input id="item" placeholder="Ej. Asador, defensa UTV, portón..."></div><div><label for="details">Descripción de lo que necesitas</label><textarea id="details" required placeholder="Medidas, modelo, ubicación y detalles de tu proyecto"></textarea></div><button class="btn" type="submit">Enviar solicitud por WhatsApp ↗</button><small style="color:#aaa">No se envía automáticamente: confirma el mensaje en WhatsApp.</small></form></div></section></main>
+<div class="wrap contact">
+  <div>
+    <div class="eyebrow">Hablemos de tu proyecto</div>
+    <h2 id="titulo-contacto">SOLICITA TU COTIZACIÓN</h2>
+    <p>Cuéntanos qué necesitas. Al enviar el formulario se abrirá el WhatsApp de la oficina con tu solicitud preparada.</p>
+    <p><strong>Oficina:</strong> +52 659 393 1946
+      <span class="contact-actions">
+        <a href="tel:+526593931946" aria-label="Llamar a la oficina">Llamar</a>
+        <a href="https://wa.me/526593931946" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de la oficina">WhatsApp</a>
+      </span>
+    </p>
+    <p><strong>Contacto personal:</strong> +52 659 393 6581
+      <span class="contact-actions">
+        <a href="tel:+526593936581" aria-label="Llamar al contacto personal">Llamar</a>
+        <a href="https://wa.me/526593936581" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp del contacto personal">WhatsApp</a>
+      </span>
+    </p>
+    <p><b>Ubicación:</b> Namiquipa, Chihuahua, México</p>
+  </div>
+  <form id="quote"><div><label for="name">Tu nombre</label><input id="name" required placeholder="Nombre completo"></div><div><label for="phone">Tu teléfono (opcional)</label><input id="phone" inputmode="tel" placeholder="Número de contacto"></div><div><label for="brand">Marca o área</label><select id="brand"><option>Industrias Olivas</option><option>Asadores Pabol</option><option>PX Customs</option></select></div><div><label for="item">Producto o proyecto</label><input id="item" placeholder="Ej. Asador, defensa UTV, portón..."></div><div><label for="details">Descripción de lo que necesitas</label><textarea id="details" required placeholder="Medidas, modelo, ubicación y detalles de tu proyecto"></textarea></div><button class="btn" type="submit">Enviar solicitud por WhatsApp ↗</button><small style="color:#aaa">No se envía automáticamente: confirma el mensaje en WhatsApp.</small></form>
+</div></section></main>
 <footer>
   <div class="wrap">
     <section class="footer-social" aria-labelledby="titulo-redes">
